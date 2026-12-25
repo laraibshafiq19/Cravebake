@@ -1,0 +1,6 @@
+{
+  "name": "CraveBake - Custom Bakery & Advanced Discount System",
+  "description": "Complete customer customization system for cakes, mithai, and bakery items with 6% sign-in discount, 4% special order discount, kitchen queue, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
